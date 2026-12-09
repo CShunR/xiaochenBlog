@@ -99,14 +99,14 @@ const md5 = require("md5");
         await settingModel.create({
             avatar: '/static/images/avatar.jpeg',
             siteTitle: '我的个人空间',
-            github: '',
+            github: 'https://github.com/CShunR/xiaochenBlog',
             qq: '3263023350',
             qqQrCode: '/static/images/zuotian9652.jpg',
             weixin: 'yh777bao',
             weixinQrCode: '/static/images/zuotian9652.jpg',
             mail: 'duyi@gmail.com',
             icp: '黑ICP备17001719号',
-            githubName: 'DuYi-Edu',
+            githubName: 'CShunR/xiaochenBlog',
             favicon: 'http://mdrs.yuanjin.tech/Fs4CDlC6mwe_WXLMIiXcmSJLHO4f'
         });
         console.log("初始化全局设置数据...");
