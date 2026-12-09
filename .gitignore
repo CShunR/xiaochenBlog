@@ -1,0 +1,25 @@
+# ===== 依赖 =====
+node_modules/
+
+# ===== 环境变量与密钥（不入库；需要时参考各项目 .env.example）=====
+.env
+.env.*
+!.env.example
+
+# ===== 部署工具 / 数据库备份（含服务器密码、SQL dump，严禁入库）=====
+.tools/
+backup/
+
+# ===== 运行时用户上传文件（保留仓库自带 static/images、static/avatar）=====
+mysite-express2/public/static/uploads/
+
+# ===== 前端嵌套 Git 历史备份（初始化单仓库时改名保留，不入库）=====
+mysite-vue/.git.init-backup/
+
+# ===== 日志 / 系统 / 编辑器 =====
+*.log
+logs/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
